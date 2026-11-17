@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (1.0.3)
+
+### Fixes
+
+- `DumpWantedSort --format tsv`: titles and namespace labels starting with `=`, `+`, `-` or `@` are now neutralised like the CSV output, so they cannot run as formulas when the file is opened in a spreadsheet
+
 ## 1.0.2 — 2026-08-14
 
 ### Fixes

@@ -185,7 +185,9 @@ class DumpWantedSort extends Maintenance {
 				$this->output( "|-\n| $nsNameForWiki || [[$prefixed]] || $value\n" );
 				break;
 			case 'tsv':
-				$this->output( "$prefixed\t$nsLabel\t$nsId\t$value\n" );
+				// Same formula-injection guard as the CSV paths (titles may start with = + - @).
+				$this->output( WantedSortCsv::formulaSafe( $prefixed ) . "\t"
+					. WantedSortCsv::formulaSafe( $nsLabel ) . "\t$nsId\t$value\n" );
 				break;
 			default: // csv
 				$this->output(

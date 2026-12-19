@@ -32,7 +32,7 @@
 |phabricator     =
 |vagrant-role    =
 }}
-The '''WantedSort''' extension provides '''Special:WantedSort''', a filterable and sortable report of [[Help:Wanted pages|wanted pages]] (titles that are linked but do not exist). It is an alternative to core {{ll|Help:Special pages|Special:WantedPages}} when editors need namespace filters, flexible sort order, CSV export, or a CLI dump.
+The '''WantedSort''' extension provides '''Special:WantedSort''', a filterable and sortable report of wanted pages. It is an alternative to core {{ll|Help:Special pages|Special:WantedPages}} when editors need namespace filters, flexible sort order, CSV export, or a CLI dump.
 
 Developed for [https://saintapedia.org/ Saintapedia].
 
@@ -144,7 +144,7 @@ Each result page is cached in the main WAN object cache (5 minutes normally; 1 h
 * {{ll|Help:Special pages}} — Core special pages including WantedPages
 * {{ll|Manual:$wgMiserMode}} — Expensive-query limits
 * [https://github.com/Saintapedia/WantedSort GitHub repository]
-* [https://dev.saintapedia.org/wiki/Special:WantedSort Live demo (Saintapedia dev)]
+* [https://saintapedia.org/wiki/Special:WantedSort Live demo (Saintapedia)]
 
 [[Category:Special page extensions]]
 [[Category:Extensions by Saintapedia{{#translation:}}]]

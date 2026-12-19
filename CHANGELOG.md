@@ -1,11 +1,23 @@
 # Changelog
 
-## Unreleased
+## 1.0.3 — 2026-12-18
 
 ### Fixes
 
 - MediaWiki 1.47 compatibility: only call the deprecated `Database::getCacheSetOptions()` on cores older than 1.47 (it is a no-op there)
 - PHP 8.4: pass the `$escape` argument to `fputcsv()` explicitly (same value as the old default, so the CSV output is unchanged)
+
+### Changed
+
+- Special:Version links to [Extension:WantedSort](https://www.mediawiki.org/wiki/Extension:WantedSort) on mediawiki.org instead of the GitHub repository
+- Tested on MediaWiki 1.43 and 1.47
+
+### Install pin
+
+```bash
+git clone --branch v1.0.3 --depth 1 \
+  https://github.com/Saintapedia/WantedSort.git WantedSort
+```
 
 ## 1.0.2 — 2026-08-14
 

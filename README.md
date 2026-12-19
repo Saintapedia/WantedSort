@@ -4,7 +4,7 @@ MediaWiki extension that provides **[Special:WantedSort](https://dev.saintapedia
 
 | | |
 |--|--|
-| **Release** | [v1.0.2](https://github.com/Saintapedia/WantedSort/releases/tag/v1.0.2) |
+| **Release** | [v1.0.3](https://github.com/Saintapedia/WantedSort/releases/tag/v1.0.3) |
 | **Deploy** | [DEPLOY.md](./DEPLOY.md) |
 | **Changelog** | [CHANGELOG.md](./CHANGELOG.md) |
 | **User help (wikitext)** | [docs/Help-WantedSort.wikitext](./docs/Help-WantedSort.wikitext) → on-wiki `Help:WantedSort` |
@@ -33,7 +33,7 @@ Prefer a release tag (not floating `main`):
 
 ```bash
 cd /path/to/mediawiki/extensions
-git clone --branch v1.0.2 --depth 1 \
+git clone --branch v1.0.3 --depth 1 \
   https://github.com/Saintapedia/WantedSort.git WantedSort
 ```
 

@@ -1,8 +1,8 @@
 {
 	"name": "WantedSort",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"author": [ "Tom Horsley" ],
-	"url": "https://github.com/Saintapedia/WantedSort",
+	"url": "https://www.mediawiki.org/wiki/Extension:WantedSort",
 	"descriptionmsg": "wantedsort-desc",
 	"license-name": "GPL-2.0-or-later",
 	"type": "specialpage",

@@ -162,7 +162,7 @@ class SpecialWantedSort extends SpecialPage {
 		// Content language: namespace labels must match Title prefixes / filter form.
 		$nsNames = $this->getContentLanguage()->getNamespaces();
 
-		fputcsv( $handle, WantedSortCsv::COLUMNS );
+		fputcsv( $handle, WantedSortCsv::COLUMNS, ',', '"', '\\' );
 
 		foreach ( $rows as $row ) {
 			$title = Title::makeTitleSafe( $row['namespace'], $row['title'] );
@@ -177,7 +177,7 @@ class SpecialWantedSort extends SpecialPage {
 				WantedSortCsv::formulaSafe( $nsLabel ),
 				$nsId,
 				$row['value'],
-			] );
+			], ',', '"', '\\' );
 		}
 
 		if ( $truncated ) {
@@ -420,7 +420,10 @@ class SpecialWantedSort extends SpecialPage {
 				$fromCache = false;
 				$dbr = $this->dbProvider->getReplicaDatabase();
 				// Prevent caching results from a lagged replica for the full TTL.
-				$setOpts += Database::getCacheSetOptions( $dbr );
+				// (Deprecated and a no-op since 1.47, so only call it on older cores.)
+				if ( version_compare( MW_VERSION, '1.47', '<' ) ) {
+					$setOpts += Database::getCacheSetOptions( $dbr );
+				}
 				// Pass the same $dbr so cache-set options and the SELECT share one handle.
 				return $this->queryResultPage( $namespace, $sort, $dir, $limit, $offset, $threshold, $dbr );
 			},

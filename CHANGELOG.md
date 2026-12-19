@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Fixes
+
+- MediaWiki 1.47 compatibility: only call the deprecated `Database::getCacheSetOptions()` on cores older than 1.47 (it is a no-op there)
+- PHP 8.4: pass the `$escape` argument to `fputcsv()` explicitly (same value as the old default, so the CSV output is unchanged)
+
 ## 1.0.2 — 2026-08-14
 
 ### Fixes
